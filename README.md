@@ -21,3 +21,6 @@ Dies ist ein kleiner "Patch" für den newGRF "DB Set XL".
 Jetzt funktioniert das "DB Set XL" ordnungsgemäß mit dem newGRF "Axis eXtreme Industry".
 
 Jede inkompatible Frachtklasse ist nun mit den DB Güterwagen transportierbar.
+
+
+Credits to Michael Blunck for creating the set "DB Set XL"
